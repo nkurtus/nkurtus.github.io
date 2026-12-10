@@ -90,11 +90,6 @@
       letter-spacing: -0.02em;
       display: flex;
       align-items: center;
-      gap: 8px;
-    }
-
-    .brand-prompt {
-      color: var(--accent-emerald);
     }
 
     .nav-menu {
@@ -265,22 +260,6 @@
       font-weight: 700;
       letter-spacing: -0.03em;
       margin-bottom: 14px;
-    }
-
-    .cursor {
-      display: inline-block;
-      width: 11px;
-      height: 1.05em;
-      background: var(--accent-cyan);
-      vertical-align: -2px;
-      margin-left: 4px;
-      animation: blink 1.1s steps(2, start) infinite;
-    }
-
-    @keyframes blink {
-      to {
-        visibility: hidden;
-      }
     }
 
     .hero-subtitle {
@@ -681,9 +660,7 @@
   <!-- Sticky Navigation Bar -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#home" class="brand">
-        <span class="brand-prompt">&gt;_</span> kurtus_nielson
-      </a>
+      <a href="#home" class="brand">Kurtus Nielson</a>
 
       <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="navMenu">
         Menu ☰
@@ -727,7 +704,7 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
       <span class="hero-eyebrow">Manufacturing Engineering &amp; Data Analysis // BYU '26</span>
-      <h1>Kurtus Nielson<span class="cursor" aria-hidden="true"></span></h1>
+      <h1>Kurtus Nielson</h1>
       <p class="hero-subtitle">Turning noisy operational and field data into verified engineering decisions.</p>
       <p class="hero-bio">
         Manufacturing Engineering senior at Brigham Young University and Lean Six Sigma Black Belt (GSIP) combining statistical modeling in R and Python with hands-on aerospace and precision CNC production. From running ANOVA and ANCOVA studies that cut ultrasonic inspection costs by $15,000/year to modeling National Park hiker satisfaction across thousands of trail reviews, I build reproducible analytical workflows that solve real-world problems.
